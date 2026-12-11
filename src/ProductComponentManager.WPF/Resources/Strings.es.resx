@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve"><value>Gestor de Productos y Componentes Médicos</value></data>
+  <data name="AppSubtitle" xml:space="preserve"><value>Ingeniería BOM y Control de Costos</value></data>
+  <data name="LanguageLabel" xml:space="preserve"><value>Idioma:</value></data>
+  <data name="AutoRefreshLabel" xml:space="preserve"><value>Auto-Actualizar (2 min)</value></data>
+  <data name="RefreshNow" xml:space="preserve"><value>Actualizar Ahora</value></data>
+  <data name="LastSynced" xml:space="preserve"><value>Última sincronización:</value></data>
+  <data name="PortfolioTotalCost" xml:space="preserve"><value>Costo Total del Portafolio</value></data>
+  <data name="ProductsHeader" xml:space="preserve"><value>Productos</value></data>
+  <data name="ComponentsHeader" xml:space="preserve"><value>Componentes del Producto</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Buscar por código o nombre...</value></data>
+  <data name="StatusLabel" xml:space="preserve"><value>Estado:</value></data>
+  <data name="SortByLabel" xml:space="preserve"><value>Ordenar:</value></data>
+  <data name="StatusAll" xml:space="preserve"><value>Todos</value></data>
+  <data name="StatusActive" xml:space="preserve"><value>Activo</value></data>
+  <data name="StatusInactive" xml:space="preserve"><value>Inactivo</value></data>
+  <data name="SortCode" xml:space="preserve"><value>Código</value></data>
+  <data name="SortName" xml:space="preserve"><value>Nombre</value></data>
+  <data name="SortCost" xml:space="preserve"><value>Costo Total</value></data>
+  <data name="AddProduct" xml:space="preserve"><value>Agregar Producto</value></data>
+  <data name="EditProduct" xml:space="preserve"><value>Editar Producto</value></data>
+  <data name="DeleteProduct" xml:space="preserve"><value>Eliminar Producto</value></data>
+  <data name="AddComponent" xml:space="preserve"><value>Agregar Componente</value></data>
+  <data name="EditComponent" xml:space="preserve"><value>Editar Componente</value></data>
+  <data name="DeleteComponent" xml:space="preserve"><value>Eliminar Componente</value></data>
+  <data name="Save" xml:space="preserve"><value>Guardar</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="ColCode" xml:space="preserve"><value>Código</value></data>
+  <data name="ColName" xml:space="preserve"><value>Nombre</value></data>
+  <data name="ColCategory" xml:space="preserve"><value>Categoría</value></data>
+  <data name="ColStatus" xml:space="preserve"><value>Estado</value></data>
+  <data name="ColComponents" xml:space="preserve"><value>Ítems</value></data>
+  <data name="ColTotalCost" xml:space="preserve"><value>Costo Total</value></data>
+  <data name="ColSpec" xml:space="preserve"><value>Especificación</value></data>
+  <data name="ColQty" xml:space="preserve"><value>Cant.</value></data>
+  <data name="ColUnitCost" xml:space="preserve"><value>Costo Unit.</value></data>
+  <data name="ProductEditorTitle" xml:space="preserve"><value>Detalles del Producto</value></data>
+  <data name="ComponentEditorTitle" xml:space="preserve"><value>Detalles del Componente</value></data>
+  <data name="FieldProductCode" xml:space="preserve"><value>Código de Producto *</value></data>
+  <data name="FieldProductName" xml:space="preserve"><value>Nombre de Producto *</value></data>
+  <data name="FieldCategory" xml:space="preserve"><value>Categoría</value></data>
+  <data name="FieldDescription" xml:space="preserve"><value>Descripción</value></data>
+  <data name="FieldIsActive" xml:space="preserve"><value>Producto Activo</value></data>
+  <data name="FieldComponentCode" xml:space="preserve"><value>Código de Componente *</value></data>
+  <data name="FieldComponentName" xml:space="preserve"><value>Nombre de Componente *</value></data>
+  <data name="FieldSpecification" xml:space="preserve"><value>Especificación</value></data>
+  <data name="FieldQuantity" xml:space="preserve"><value>Cantidad *</value></data>
+  <data name="FieldUnitCost" xml:space="preserve"><value>Costo Unitario ($) *</value></data>
+  <data name="SelectedProductCostLabel" xml:space="preserve"><value>Costo Total del Producto Seleccionado:</value></data>
+  <data name="ConfirmDeleteTitle" xml:space="preserve"><value>Confirmar Eliminación</value></data>
+  <data name="ConfirmDeleteProductMsg" xml:space="preserve"><value>¿Eliminar el producto '{0}' y todos sus componentes asociados?</value></data>
+  <data name="ConfirmDeleteComponentMsg" xml:space="preserve"><value>¿Eliminar el componente '{0}'?</value></data>
+  <data name="Validation_ProductRequired" xml:space="preserve"><value>Los detalles del producto son obligatorios.</value></data>
+  <data name="Validation_ProductCodeRequired" xml:space="preserve"><value>El Código de Producto es obligatorio.</value></data>
+  <data name="Validation_ProductCodeLength" xml:space="preserve"><value>El Código de Producto no puede exceder 50 caracteres.</value></data>
+  <data name="Validation_ProductNameRequired" xml:space="preserve"><value>El Nombre de Producto es obligatorio.</value></data>
+  <data name="Validation_ProductNameLength" xml:space="preserve"><value>El Nombre de Producto no puede exceder 150 caracteres.</value></data>
+  <data name="Validation_ComponentRequired" xml:space="preserve"><value>Los detalles del componente son obligatorios.</value></data>
+  <data name="Validation_ComponentCodeRequired" xml:space="preserve"><value>El Código de Componente es obligatorio.</value></data>
+  <data name="Validation_ComponentCodeLength" xml:space="preserve"><value>El Código de Componente no puede exceder 50 caracteres.</value></data>
+  <data name="Validation_ComponentNameRequired" xml:space="preserve"><value>El Nombre de Componente es obligatorio.</value></data>
+  <data name="Validation_ComponentNameLength" xml:space="preserve"><value>El Nombre de Componente no puede exceder 150 caracteres.</value></data>
+  <data name="Validation_QuantityPositive" xml:space="preserve"><value>La Cantidad debe ser mayor que 0.</value></data>
+  <data name="Validation_UnitCostNonNegative" xml:space="preserve"><value>El Costo Unitario no puede ser negativo.</value></data>
+  <data name="Msg_DataRefreshed" xml:space="preserve"><value>Se sincronizaron {0} productos desde SQL Server ({1}).</value></data>
+  <data name="Msg_AutoRefreshTag" xml:space="preserve"><value>Auto</value></data>
+  <data name="Msg_ManualRefreshTag" xml:space="preserve"><value>Manual</value></data>
+  <data name="Msg_ProductSaved" xml:space="preserve"><value>Producto '{0}' guardado correctamente.</value></data>
+  <data name="Msg_ProductDeleted" xml:space="preserve"><value>Producto '{0}' eliminado.</value></data>
+  <data name="Msg_ComponentSaved" xml:space="preserve"><value>Componente '{0}' guardado correctamente.</value></data>
+  <data name="Msg_ComponentDeleted" xml:space="preserve"><value>Componente '{0}' eliminado.</value></data>
+  <data name="Msg_DbError" xml:space="preserve"><value>Error de base de datos. Verifique la conexión a SQL Server y los registros.</value></data>
+</root>
